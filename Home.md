@@ -4,7 +4,7 @@
 * mysql RDBMS
 * ADDED PersistenceConfig 
 *  created  LocalSessionFactoryBean from the hibernate4 package – which replaces the older AnnotationSessionFactoryBean from 
-*  the hibernate3 package. 
+ the hibernate3 package. 
 * ADDED properties
 * injected SessionFactory in DAO, and written Test Cases..
 * using a proper connection pool instead of the dev-only Spring implementation – the DriverManagerDataSource. 
