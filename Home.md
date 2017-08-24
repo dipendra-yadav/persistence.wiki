@@ -10,3 +10,13 @@
 * using a proper connection pool instead of the dev-only Spring implementation – the DriverManagerDataSource. 
   using here the Tomcat JDBC Connection Pool:
 
+*  In case of XML configuration
+ the  XML file is bootstrapped into the Spring context using a @Configuration class:
+ @Configuration
+ @EnableTransactionManagement
+ @ImportResource({ "classpath:persistenceConfig.xml" })
+ public class PersistenceXmlConfig {
+ //
+}
+
+
